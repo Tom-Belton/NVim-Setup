@@ -1,1 +1,1 @@
-#My nvim get up!
+# My nvim get up!
